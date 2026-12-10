@@ -3,7 +3,8 @@
 [![reward](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/Akhmad045/3am-refactor-20261210/reward.svg)](https://make.fun/c/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 
 Entry for the [make.fun bounty](https://make.fun/c/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
-`u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15`: one
+`u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15` (also on the
+[bounty page](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)): one
 sentence of about twenty-five words — the commit message an AI agent
 leaves after a 3 a.m. refactor nobody asked for, cheerful, certain,
 and slightly alarming about what it touched.
